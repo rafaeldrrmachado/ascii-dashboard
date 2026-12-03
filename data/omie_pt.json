@@ -2,8 +2,8 @@
   "market": "MIBEL_PT",
   "source": "OMIE (marginalpdbcpt)",
   "currency": "EUR/MWh",
-  "last_updated": "2026-12-03T05:46:58.546600",
-  "total_points": 3072,
+  "last_updated": "2026-12-03T16:05:58.313328",
+  "total_points": 3168,
   "values": [
     {
       "datetime": "2026-11-02T00:00:00",
@@ -18435,6 +18435,582 @@
       "datetime": "2026-12-03T23:45:00",
       "value": 222.45,
       "price_es": 222.45,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T00:00:00",
+      "value": 270.0,
+      "price_es": 270.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T00:15:00",
+      "value": 259.96,
+      "price_es": 259.96,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T00:30:00",
+      "value": 255.0,
+      "price_es": 255.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T00:45:00",
+      "value": 241.08,
+      "price_es": 241.08,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T01:00:00",
+      "value": 246.0,
+      "price_es": 246.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T01:15:00",
+      "value": 241.08,
+      "price_es": 241.08,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T01:30:00",
+      "value": 235.0,
+      "price_es": 235.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T01:45:00",
+      "value": 230.55,
+      "price_es": 230.55,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T02:00:00",
+      "value": 228.9,
+      "price_es": 228.9,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T02:15:00",
+      "value": 221.26,
+      "price_es": 221.26,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T02:30:00",
+      "value": 217.35,
+      "price_es": 217.35,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T02:45:00",
+      "value": 216.0,
+      "price_es": 216.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T03:00:00",
+      "value": 211.46,
+      "price_es": 211.46,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T03:15:00",
+      "value": 210.0,
+      "price_es": 210.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T03:30:00",
+      "value": 210.75,
+      "price_es": 210.75,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T03:45:00",
+      "value": 211.46,
+      "price_es": 211.46,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T04:00:00",
+      "value": 210.0,
+      "price_es": 210.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T04:15:00",
+      "value": 207.67,
+      "price_es": 207.67,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T04:30:00",
+      "value": 209.0,
+      "price_es": 209.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T04:45:00",
+      "value": 210.3,
+      "price_es": 210.3,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T05:00:00",
+      "value": 210.0,
+      "price_es": 210.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T05:15:00",
+      "value": 212.16,
+      "price_es": 212.16,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T05:30:00",
+      "value": 215.0,
+      "price_es": 215.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T05:45:00",
+      "value": 216.0,
+      "price_es": 216.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T06:00:00",
+      "value": 212.0,
+      "price_es": 212.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T06:15:00",
+      "value": 221.27,
+      "price_es": 221.27,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T06:30:00",
+      "value": 231.0,
+      "price_es": 231.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T06:45:00",
+      "value": 241.08,
+      "price_es": 241.08,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T07:00:00",
+      "value": 249.49,
+      "price_es": 249.49,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T07:15:00",
+      "value": 270.28,
+      "price_es": 270.28,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T07:30:00",
+      "value": 272.48,
+      "price_es": 272.48,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T07:45:00",
+      "value": 275.3,
+      "price_es": 275.3,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T08:00:00",
+      "value": 277.31,
+      "price_es": 277.31,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T08:15:00",
+      "value": 281.99,
+      "price_es": 281.99,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T08:30:00",
+      "value": 282.0,
+      "price_es": 282.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T08:45:00",
+      "value": 272.95,
+      "price_es": 272.95,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T09:00:00",
+      "value": 260.57,
+      "price_es": 260.57,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T09:15:00",
+      "value": 255.5,
+      "price_es": 240.0,
+      "decoupled": true
+    },
+    {
+      "datetime": "2026-12-04T09:30:00",
+      "value": 254.99,
+      "price_es": 224.0,
+      "decoupled": true
+    },
+    {
+      "datetime": "2026-12-04T09:45:00",
+      "value": 255.0,
+      "price_es": 206.97,
+      "decoupled": true
+    },
+    {
+      "datetime": "2026-12-04T10:00:00",
+      "value": 218.38,
+      "price_es": 218.38,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T10:15:00",
+      "value": 220.0,
+      "price_es": 220.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T10:30:00",
+      "value": 211.46,
+      "price_es": 211.46,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T10:45:00",
+      "value": 203.9,
+      "price_es": 203.9,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T11:00:00",
+      "value": 205.0,
+      "price_es": 205.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T11:15:00",
+      "value": 203.54,
+      "price_es": 203.54,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T11:30:00",
+      "value": 203.54,
+      "price_es": 203.54,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T11:45:00",
+      "value": 200.5,
+      "price_es": 200.5,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T12:00:00",
+      "value": 200.5,
+      "price_es": 200.5,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T12:15:00",
+      "value": 200.5,
+      "price_es": 200.5,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T12:30:00",
+      "value": 200.37,
+      "price_es": 200.37,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T12:45:00",
+      "value": 200.0,
+      "price_es": 200.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T13:00:00",
+      "value": 200.0,
+      "price_es": 200.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T13:15:00",
+      "value": 200.0,
+      "price_es": 200.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T13:30:00",
+      "value": 200.0,
+      "price_es": 200.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T13:45:00",
+      "value": 199.8,
+      "price_es": 199.8,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T14:00:00",
+      "value": 199.4,
+      "price_es": 199.4,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T14:15:00",
+      "value": 200.0,
+      "price_es": 200.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T14:30:00",
+      "value": 200.0,
+      "price_es": 200.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T14:45:00",
+      "value": 200.0,
+      "price_es": 200.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T15:00:00",
+      "value": 198.11,
+      "price_es": 198.11,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T15:15:00",
+      "value": 199.4,
+      "price_es": 199.4,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T15:30:00",
+      "value": 200.5,
+      "price_es": 200.5,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T15:45:00",
+      "value": 203.69,
+      "price_es": 203.69,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T16:00:00",
+      "value": 203.61,
+      "price_es": 203.61,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T16:15:00",
+      "value": 212.99,
+      "price_es": 212.99,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T16:30:00",
+      "value": 230.4,
+      "price_es": 230.4,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T16:45:00",
+      "value": 251.5,
+      "price_es": 251.5,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T17:00:00",
+      "value": 254.0,
+      "price_es": 254.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T17:15:00",
+      "value": 272.48,
+      "price_es": 272.48,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T17:30:00",
+      "value": 293.49,
+      "price_es": 293.49,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T17:45:00",
+      "value": 291.04,
+      "price_es": 291.04,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T18:00:00",
+      "value": 274.36,
+      "price_es": 274.36,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T18:15:00",
+      "value": 281.85,
+      "price_es": 281.85,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T18:30:00",
+      "value": 292.44,
+      "price_es": 292.44,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T18:45:00",
+      "value": 296.01,
+      "price_es": 296.01,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T19:00:00",
+      "value": 289.73,
+      "price_es": 289.73,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T19:15:00",
+      "value": 295.71,
+      "price_es": 295.71,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T19:30:00",
+      "value": 294.53,
+      "price_es": 294.53,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T19:45:00",
+      "value": 296.8,
+      "price_es": 296.8,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T20:00:00",
+      "value": 296.01,
+      "price_es": 296.01,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T20:15:00",
+      "value": 296.31,
+      "price_es": 296.31,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T20:30:00",
+      "value": 291.27,
+      "price_es": 291.27,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T20:45:00",
+      "value": 288.02,
+      "price_es": 288.02,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T21:00:00",
+      "value": 300.0,
+      "price_es": 300.0,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T21:15:00",
+      "value": 294.02,
+      "price_es": 294.02,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T21:30:00",
+      "value": 277.31,
+      "price_es": 277.31,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T21:45:00",
+      "value": 272.86,
+      "price_es": 272.86,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T22:00:00",
+      "value": 271.54,
+      "price_es": 271.54,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T22:15:00",
+      "value": 270.28,
+      "price_es": 270.28,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T22:30:00",
+      "value": 262.01,
+      "price_es": 262.01,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T22:45:00",
+      "value": 250.37,
+      "price_es": 250.37,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T23:00:00",
+      "value": 256.54,
+      "price_es": 256.54,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T23:15:00",
+      "value": 246.5,
+      "price_es": 246.5,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T23:30:00",
+      "value": 242.41,
+      "price_es": 242.41,
+      "decoupled": false
+    },
+    {
+      "datetime": "2026-12-04T23:45:00",
+      "value": 231.96,
+      "price_es": 231.96,
       "decoupled": false
     }
   ]
